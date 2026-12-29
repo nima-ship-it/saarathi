@@ -1,0 +1,19 @@
+ Order ID ,Customer Name,EMAIL,City,order_date,Product,Qty,Unit Price,Status,Unit Price ,notes,Issue,Total
+1001,Asha Sharma,asha@example.com,Kathmandu,2026-05-01,Webcam,2.0,2500.0,Delivered,2500.0,,,5000.0
+1002,Bikash Thapa,bikash@example.com,Kathmandu,2026-01-05,Keyboard,1.0,1200.0,Delivered,1200.0,urgent,,1200.0
+1003,Chandra Rai,chandra@example.com,Pokhara,2026-01-07,Webcam,1.0,2500.0,Shipped,2500.0,,,2500.0
+1004,Dipa Gurung,,Pokhara,2026-09-01,Mouse,0.0,600.0,Pending,600.0,,,0.0
+1005,,esha@example.com,Lalitpur,2026-02-13,Monitor,1.0,18000.0,Pending,18000.0,,,18000.0
+1006,Firoj Ansari,firoj@example.com,Birgunj,2026-01-11,Key Board,5.0,1200.0,Cancelled,1200.0,???,,6000.0
+1007,Gita K.C.,gita@example.com,Kathmandu,2026-12-01,Monitor,1.0,180000.0,Delivered,180000.0,check price,,180000.0
+1008,Hari Prasad Adhikari,hari@example.com,Butwal,,Mouse,2.0,,Shipped,,,,
+1009,Isha   Lama,isha@example.com,Bhaktapur,2026-01-15,Web Cam,200.0,2500.0,Delivered,2500.0,bulk?,,500000.0
+1010,Jeevan Shrestha,jeevan@example.com,Kathmandu,2026-01-15,Keyboard,2.0,1200.0,Delivered,1200.0,,,2400.0
+1011,Kiran Magar,kiran@example.com,Biratnagar,2026-01-18,Mouse,,600.0,Shipped,600.0,-,,
+1012,Laxmi Yadav,laxmi@example.com,Janakpur,2026-01-19,Monitor,1.0,18000.0,Delivered,18000.0,,,18000.0
+1013,Asha Sharma,asha@example.com,Kathmandu,2026-01-20,Mouse,1.0,600.0,Delivered,600.0,repeat customer,,600.0
+1014,Manoj Karki,manoj@example.com,Dharan,2027-01-22,Webcam,1.0,2500.0,Pending,2500.0,,,2500.0
+1015,Nisha Tamang,nisha@example.com,Lalitpur,2026-01-23,Keyboard,3.0,0.0,Delivered,0.0,free??,,0.0
+1016,Om Prakash,om@example.com,Pokhra,2026-01-25,Mouse,2.0,600.0,Pending,600.0,,,1200.0
+1006,Puja Bhandari,puja@example.com,Hetauda,2026-01-26,Webcam,1.0,2500.0,Shipped,2500.0,,,2500.0
+TOTAL,,,,,,999.0,,,,end of report,,

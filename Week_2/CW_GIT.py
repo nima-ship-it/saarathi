@@ -39,7 +39,7 @@ with open("daily_sales.txt", encoding="utf-8") as f:
 
 # Nepali text: always state the encoding
 with open("greet.txt", "w", encoding="utf-8") as f:
-    f.write("नमस्ते, Kathmandu!\n")
+    f.write("नमस्ते, Pokhara!\n")
 with open("greet.txt", encoding="utf-8") as f:
     print(f.read().strip())
 
